@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@jpedroschmitz](https://github.com/jpedroschmitz) in [jpedroschmitz/typescript-nextjs-starter](https://github.com/jpedroschmitz/typescript-nextjs-starter).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/26466516/141659551-d7ba5630-7200-46fe-863b-87818dae970a.png" alt="Next.js TypeScript Starter">
 </p>
